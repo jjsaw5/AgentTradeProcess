@@ -3569,3 +3569,27 @@ Session launched from this repository (§0 satisfied).
 - **The first-bar check was graded by me, of my own output.** This is a standing self-grading conflict, named.
 - **No unratified rule applied.** I-27 is cited as a proposal only.
 - **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended for the owner's open position.
+
+## 2026-11-30 — NO BRIEF (third session running); first-bar check #61 (10:16 not run); no-brief review (n stays 67); owner did not trade (NVDA call open, account $300.20); DB sync DEFERRED (twenty-eighth night); option marks session 39 (post-sample)
+
+- **No brief** at 9:47, 10:16 or 17:00 ET. That is three sessions running (11/25, 11/27, 11/30) and six full misses in all.
+- **First-bar checks:**
+  - **9:46 (no-brief fallback):** UNCLEAR, no lean — a small gap above Friday's range held through a narrow opening bar.
+  - **10:16:** not run.
+- **The day:** two-way and narrow. The failed-gap lines held on closes; the extension lines crossed at midday without follow-through. SPY +0.51%, QQQ +1.08%, IWM / DIA flat, XLP −1.60%. Driver: NO CLEAR DRIVER FOUND.
+- **No-brief review** (`brief-review/reviews/2026-11-30.md`): the 9:46 check graded **HIT**.
+- **Owner (R-3, day 48):** no option orders. NVDA 2027-02-19 205C open, marked $228 (−$307). Account $300.20.
+- **Scorecard:** NO-BRIEF row; first-bar cumulative updated; n unchanged.
+- **Ledger:** I-27 evidence (the seventh instance; a new three-session run). No new proposal.
+- **Option marks:** 8 recorded, 0 missing. Session 39, post-sample.
+- **DB sync DEFERRED; MUST_MENTION NOT regenerated.** There are no credentials. No credential recovery was attempted.
+- **Tooling note:** the session notice says GitHub's built-in MCP tools are retired and `gh api` is the route. This session used none: git push over the existing remote worked as before.
+
+### DEVIATIONS
+
+- **DB sync and MUST_MENTION regeneration skipped for the twenty-eighth night.** Credentials are still not provisioned.
+- **The brief did not run for the third session running.** The first-bar fallback ran on Friday's levels.
+- **Grading judgement, named:** the 9:46 check graded HIT (UNCLEAR with no lean on a two-way day) although the extension lines were crossed at midday. Neither crossing followed through: from 9:45 to 3:00 SPY moved +0.08% and QQQ +0.35%.
+- **The first-bar check was graded by me, of my own output.** This is a standing self-grading conflict, named.
+- **No unratified rule applied.** I-27 is cited as a proposal only.
+- **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended for the owner's open position.
