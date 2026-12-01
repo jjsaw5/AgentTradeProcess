@@ -3593,3 +3593,26 @@ Session launched from this repository (§0 satisfied).
 - **The first-bar check was graded by me, of my own output.** This is a standing self-grading conflict, named.
 - **No unratified rule applied.** I-27 is cited as a proposal only.
 - **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended for the owner's open position.
+
+## 2026-12-01 — NO BRIEF (fourth session running); first-bar check #62 (10:16 not run); no-brief review (n stays 67); owner did not trade (NVDA call open, account $315.15); DB sync DEFERRED (twenty-ninth night); option marks session 40 (post-sample)
+
+- **No brief** at 9:47, 10:16 or 17:00 ET. That is four sessions running and seven full misses in all.
+- **First-bar checks:**
+  - **9:46 (no-brief fallback):** UNCLEAR, no lean.
+  - **10:16:** not run.
+- **The day:** a 10:00 break of Monday's highs failed at 10:15 and was retaken from 10:45, then a steady climb. SPY +0.85%, QQQ +1.80%, SMH +3.99%, DELL +7.48%. Driver: NO CLEAR DRIVER FOUND.
+- **No-brief review** (`brief-review/reviews/2026-12-01.md`): the 9:46 check graded **MIXED** (no lean; QQQ ran +1.1% from 9:45 to 3:00).
+- **Owner (R-3, day 49):** no option orders. NVDA 2027-02-19 205C open, marked $243 (−$292). Account $315.15.
+- **Scorecard:** NO-BRIEF row; first-bar cumulative updated; n unchanged.
+- **Ledger:** I-27 evidence (the eighth instance; the longest run). No new proposal.
+- **Option marks:** 8 recorded, 0 missing. Session 40, post-sample.
+- **DB sync DEFERRED; MUST_MENTION NOT regenerated.** There are no credentials. No credential recovery was attempted.
+
+### DEVIATIONS
+
+- **DB sync and MUST_MENTION regeneration skipped for the twenty-ninth night.** Credentials are still not provisioned.
+- **The brief did not run for the fourth session running.** The first-bar fallback ran on Monday's levels.
+- **Grading judgement, named:** the 9:46 check graded MIXED, not HIT. SPY moved only +0.35% from 9:45 to 3:00, but QQQ moved +1.12% — the day ran for the index that leads the card lines.
+- **The first-bar check was graded by me, of my own output.** This is a standing self-grading conflict, named.
+- **No unratified rule applied.** I-27 is cited as a proposal only.
+- **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended for the owner's open position.
