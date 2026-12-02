@@ -3616,3 +3616,26 @@ Session launched from this repository (§0 satisfied).
 - **The first-bar check was graded by me, of my own output.** This is a standing self-grading conflict, named.
 - **No unratified rule applied.** I-27 is cited as a proposal only.
 - **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended for the owner's open position.
+
+## 2026-12-02 — NO BRIEF (fifth session running); first-bar check #63 (10:16 not run); no-brief review (n stays 67); owner did not trade (NVDA call open, account $267.14); DB sync DEFERRED (thirtieth night); option marks session 41 (post-sample)
+
+- **No brief** at 9:47 or 17:00 ET. That is five sessions running and eight full misses in all.
+- **First-bar checks:**
+  - **9:46 (no-brief fallback):** UNCLEAR, no lean.
+  - **10:16:** not run.
+- **The day:** boxed inside Tuesday's range. SPY crossed 740.24 on midday 15-minute closes without QQQ and faded; neither low line was touched. SPY −0.03%, QQQ −0.56%, SMH −2.59%, NVDA −2.93%, DIA +0.67%, XLP +1.26%. Driver: NO CLEAR DRIVER FOUND.
+- **No-brief review** (`brief-review/reviews/2026-12-02.md`): the 9:46 check graded **HIT**.
+- **Owner (R-3, day 50):** no option orders. NVDA 2027-02-19 205C open, marked $195 (−$340). Account $267.14.
+- **Scorecard:** NO-BRIEF row; first-bar cumulative updated (31 / 24 / 8 of 63); n unchanged.
+- **Ledger:** I-27 evidence (the ninth instance; the longest run). No new proposal.
+- **Option marks:** 8 recorded, 0 missing. Session 41, post-sample.
+- **DB sync DEFERRED; MUST_MENTION NOT regenerated.** There are no credentials. No credential recovery was attempted.
+
+### DEVIATIONS
+
+- **DB sync and MUST_MENTION regeneration skipped for the thirtieth night.** Credentials are still not provisioned.
+- **The brief did not run for the fifth session running.** The first-bar fallback ran on Tuesday's levels.
+- **Grading judgement, named:** the 9:46 check graded HIT although SPY alone closed 15-minute bars over the 740.24 box line at midday. The two-index AND convention needs QQQ too, and QQQ never got within $1.39 of 671.00; SPY closed back inside at 738.82. From 9:45 to 3:00 SPY moved +0.26% and QQQ +0.54%.
+- **The first-bar check was graded by me, of my own output.** This is a standing self-grading conflict, named.
+- **No unratified rule applied.** I-27 is cited as a proposal only.
+- **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended for the owner's open position.
