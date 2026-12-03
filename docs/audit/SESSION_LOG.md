@@ -3639,3 +3639,29 @@ Session launched from this repository (§0 satisfied).
 - **The first-bar check was graded by me, of my own output.** This is a standing self-grading conflict, named.
 - **No unratified rule applied.** I-27 is cited as a proposal only.
 - **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended for the owner's open position.
+
+## 2026-12-03 — NO BRIEF (sixth session running); first-bar check #64 (10:16 not run); own error in the 9:46 card corrected additively; no-brief review (n stays 67); owner did not trade (NVDA call open, account $255.05); DB sync DEFERRED (thirty-first night); option marks session 42 (post-sample)
+
+- **No brief** at 9:47, 10:16 or 17:00 ET. That is six sessions running and nine full misses in all.
+- **First-bar checks:**
+  - **9:46 (no-brief fallback):** UNCLEAR, no lean (split: SPY below Wednesday's low, QQQ inside).
+  - **10:16:** not run (no brief §3), one quiet line.
+- **Own error, corrected:** the 9:46 card's last line quoted "Split indexes = wait for agreement" as the owner's rule. No playbook or brief contains that text. I appended a correction to the card within minutes (commit 7c06ee8); the original line is left as written.
+- **The day:** a gap-down open filled; SPY and QQQ agreed at 11:00, QQQ broke over Wednesday's high and both peaked at 12:50, then faded. SPY +0.03%, QQQ +0.88%, SMH +3.03%, DELL +5.31%, XLE −1.29%. Driver: NO CLEAR DRIVER FOUND.
+- **No-brief review** (`brief-review/reviews/2026-12-03.md`): the 9:46 check graded **MIXED**.
+- **I-36:** the 12/02 review was re-checked against official closes; no grade changes; correction appended to that review.
+- **Owner (R-3, day 51):** no option orders. NVDA 2027-02-19 205C open, marked $183 (−$352). Account $255.05.
+- **Scorecard:** NO-BRIEF row; first-bar cumulative updated (31 / 25 / 8 of 64); n unchanged.
+- **Ledger:** I-27 evidence (tenth instance, with a part-(c) note on the no-brief rule line); I-36 sixteenth application. No new proposal.
+- **Option marks:** 8 recorded, 0 missing. Session 42, post-sample.
+- **DB sync DEFERRED; MUST_MENTION NOT regenerated.** There are no credentials. No credential recovery was attempted.
+
+### DEVIATIONS
+
+- **Shipped something the honesty rules would flag:** the 9:46 card quoted invented rule text as the owner's rule. It was pushed to main before I caught it. Corrected additively on the card; recorded in review §H3 and under I-27.
+- **DB sync and MUST_MENTION regeneration skipped for the thirty-first night.** Credentials are still not provisioned.
+- **The brief did not run for the sixth session running.** The first-bar fallback ran on Wednesday's levels.
+- **Grading judgement, named:** the 9:46 check graded MIXED, not HIT. Its up branch (gap fill) came true, but it called that branch "a range day," and QQQ then ran through Wednesday's high to +1.10% from 9:45.
+- **The first-bar check was graded by me, of my own output.** This is a standing self-grading conflict, named.
+- **No unratified rule applied.** I-27 and I-36 are cited as proposals only.
+- **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended for the owner's open position.
