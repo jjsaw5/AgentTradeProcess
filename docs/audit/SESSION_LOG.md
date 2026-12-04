@@ -3665,3 +3665,34 @@ Session launched from this repository (§0 satisfied).
 - **The first-bar check was graded by me, of my own output.** This is a standing self-grading conflict, named.
 - **No unratified rule applied.** I-27 and I-36 are cited as proposals only.
 - **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended for the owner's open position.
+
+## 2026-12-04 — brief graded (n=68) — a late brief with a five-hour clock error; first-bar checks #65–#66 both HIT; I-38 PROPOSED; owner did not trade (NVDA call open, account $196.05); DB sync DEFERRED (thirty-second night); option marks session 43 (post-sample)
+
+- **A brief ran today** — committed 9:40 ET (`4565f38`, fix `ec98eb9`), after the open. It claimed to have fired at **2:31 PM ET**; every "2:32 PM" price is a 9:30–9:35 print (UTC read as ET). Graded as a 9:31 brief.
+- **A 12/03 brief also existed** — an evening run committed 6:21 PM ET Thursday, after the 12/03 review. Not graded; correction appended to the 12/03 review; its Friday §0 recorded in today's §H4.
+- **First-bar checks:**
+  - **9:46:** UNCLEAR, leaning down; flagged the brief's false clock in the card.
+  - **10:16:** UNCLEAR by rule, running down on price (both indexes closed 10:00 and 10:15 below Thursday's range).
+- **The day:** a gap-down that broke lower at 10:00 and closed near the lows. SPY −1.49%, QQQ −2.62%, SMH −6.05%, SOXL −19.79%, NVDA −7.93%; XLV +1.56%, TLT +0.80%. Driver per the brief (a WSJ / OpenAI report) UNVERIFIED here.
+- **Review** (`brief-review/reviews/2026-12-04.md`): F 10/13, O HIT, M HIT (judgement), G HIT; first-bar checks 9:46 HIT, 10:16 HIT; radar 0 resolved, 2 OPEN (QQQ bear, NVDA bear part 1), META INVALIDATED; W precision 14/18, recall 8/11.
+- **Pre-registration:** the QQQ bear item's window end is set tonight, before Monday's data: the Monday 12:00 ET 15-minute close.
+- **I-36:** the 12/03 review re-checked against official closes; no grade changes.
+- **Owner (R-3, day 52):** no option orders. NVDA 2027-02-19 205C open, marked $124 (−$411). Account $196.05.
+- **Scorecard:** daily row; cumulative n=68 and all lines updated.
+- **Ledger:** **I-38 PROPOSED** (brief run-clock check). I-27 evidence (eleventh instance); I-36 seventeenth application.
+- **Option marks:** 8 recorded, 0 missing. Session 43, post-sample.
+- **DB sync DEFERRED; MUST_MENTION NOT regenerated.** There are no credentials. No credential recovery was attempted.
+- **Web searches** (generic queries, no owner details): the November 2026 jobs report (not found), the Fed's 2026 FOMC calendar (found: Dec 8–9), the WSJ / OpenAI story (not found for 12/04).
+
+### DEVIATIONS
+
+- **DB sync and MUST_MENTION regeneration skipped for the thirty-second night.** Credentials are still not provisioned.
+- **Grading judgements, named:**
+  - **Mood HIT** on the brief's "hard QQQ/semis-bearish tilt" although the label begins "Mixed". Read literally against the rubric's neutral band, it would be a MISS (SPY −1.49%).
+  - **The brief was graded as a 9:31 AM brief**, against its own 2:31 PM claim. Its time-framed advice ("85 minutes left") was graded on its levels, not its timing.
+  - **GPRO and OPEN counted as flagged** (§5 WATCH) for precision; without them precision is 12/16.
+  - **The QQQ radar item's window end** ("Monday morning") was fixed at the Monday 12:00 close, written down before Monday.
+- **Three facts not counted** (UNVERIFIED by this review): the jobs figures, the Reuters / 93% hike pricing, the WSJ OpenAI story.
+- **The first-bar checks were graded by me, of my own output.** This is a standing self-grading conflict, named.
+- **No unratified rule applied.** I-27, I-36, I-37 and I-38 are cited as proposals only.
+- **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended for the owner's open position.
