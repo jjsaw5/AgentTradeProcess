@@ -3696,3 +3696,31 @@ Session launched from this repository (§0 satisfied).
 - **The first-bar checks were graded by me, of my own output.** This is a standing self-grading conflict, named.
 - **No unratified rule applied.** I-27, I-36, I-37 and I-38 are cited as proposals only.
 - **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended for the owner's open position.
+
+## 2026-12-07 — brief graded (n=69), on time; first-bar checks #67–#68 both HIT; two radar items resolved CONF-PAID; the owner closed the 11/23 NVDA call (−$436) and made one NVDA 0DTE put round trip (+$37, grade C); DB sync DEFERRED (thirty-third night); option marks session 44 (post-sample)
+
+- **The brief ran on time** — committed 9:19:47 ET; header and data timestamps agree (9:08–9:11).
+- **First-bar checks:** 9:46 UNCLEAR leaning down; 10:16 UNCLEAR leaning down but stalling. Both HIT.
+- **The day:** the gap-down held below Friday's range from the 10:00 close and ground to afternoon lows; broad by the close (1 of 11 sectors green). SPY −0.96%, QQQ −1.58%, IWM −1.57%, TSLA −10.37%, NVDA −5.76%, META +4.01%.
+- **Review** (`brief-review/reviews/2026-12-07.md`): F 12/14, O HIT, M HIT, G HIT; radar QQQ bear CONF-PAID (thin), NVDA / TSLA bears and the GME vol test OPEN, IONQ NO-TRIGGER; carried 12/04 QQQ bear CONF-PAID, 12/04 NVDA bear confirmed Monday and OPEN; W precision 7/7, recall 10/11.
+- **Pre-registration:** the TSLA bear item's window end set to Wednesday 12/09 close (the brief named none). The 12/04 NVDA item's trigger point is the Monday 10:00 close, where its two-part confirmation completed (the rubric's definition); its window ends Tuesday's close.
+- **I-36:** the 12/04 review re-checked against official closes — one grade change (recall 8/11 → 9/12, MRNA +3.0004%); correction appended there.
+- **Owner (R-3, day 53):** three filled orders — sold the 11/23 NVDA 2027-02-19 205C at 0.99 (−$436 realized); bought an NVDA 0DTE 131P at 1.20 74 seconds later and sold it at 1.57 at 3:01 (+$37). Day −$399 realized. Account $208.02, no open options. Grade C (review-assigned). DAY-TYPE: 11/23 settled; 12/07 row added; UNCLEAR totals now 17 days, +$2,741, 7 held / 5 reversed.
+- **Scorecard:** daily row; cumulative n=69; all lines updated.
+- **Ledger:** I-29 evidence (own run history), I-36 eighteenth application, I-38 context (clock right). No new proposal.
+- **Option marks:** 8 recorded, 0 missing. Session 44, post-sample.
+- **DB sync DEFERRED; MUST_MENTION NOT regenerated.** There are no credentials. No credential recovery was attempted.
+- **Web searches** (generic queries, no owner details): NVDA's late 10-Q (found: Axios, AJC 12/04); TSLA–SpaceX talks ending (no 12/07 coverage found).
+
+### DEVIATIONS
+
+- **DB sync and MUST_MENTION regeneration skipped for the thirty-third night.** Credentials are still not provisioned.
+- **Grading judgements, named:**
+  - **QQQ #1 CONF-PAID on a 0.16% strict pay** at the noon window end (the card's "morning; dead by noon").
+  - **TSLA #3 window end set to Wednesday's close** after seeing Monday's data; the brief wrote "today/multi-day" with no end. Read strictly as "today" it would be CONF-FAILED (+2.12% against).
+  - **SOXL counted as a recall miss** (rule-triggered fragility line, no level).
+  - **The owner's trade graded C** by this review; the owner overrides.
+- **The first-bar checks were graded by me, of my own output.** This is a standing self-grading conflict, named.
+- **`playbook/PLAYBOOK.md` §6 journal not updated** — outside this routine's push scope; the owner's to write.
+- **No unratified rule applied.** I-27, I-29, I-36, I-37 and I-38 are cited as proposals only.
+- **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended. The owner's trades were read from filled orders after the fact.
