@@ -3724,3 +3724,30 @@ Session launched from this repository (§0 satisfied).
 - **`playbook/PLAYBOOK.md` §6 journal not updated** — outside this routine's push scope; the owner's to write.
 - **No unratified rule applied.** I-27, I-29, I-36, I-37 and I-38 are cited as proposals only.
 - **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended. The owner's trades were read from filled orders after the fact.
+
+## 2026-12-08 — brief graded (n=70), on time; first-bar check #69 MIXED (10:16 quiet); I-39 PROPOSED; the 12/04 NVDA radar item CONF-FAILED; the owner made one QQQ 0DTE call trade (−$143, grade D); account $65.08; DB sync DEFERRED (thirty-fourth night); option marks session 45 (post-sample)
+
+- **The brief ran on time** — committed 9:21:24 ET; header and data timestamps agree.
+- **First-bar checks:** 9:46 UNCLEAR leaning up (QQQ's opening bar closed over Monday's high; SPY inside). 10:16 correctly quiet (no 10:00 release).
+- **The day:** a Fed-eve range day — the opening pop failed at 10:00, lows at 11:00, recovery to the afternoon highs; the pair never broke together. SPY +0.45%, QQQ +0.85%, 4 of 11 sectors green. AZO reversed a beat (−6.77%); SNPS beat after the close (+6.4% after hours).
+- **Review** (`brief-review/reviews/2026-12-08.md`): F 9/12, O HIT, M HIT, G HIT; first-bar 9:46 MIXED; radar 0 resolved today, SPY/QQQ NO-TRIGGER, NVDA / TSLA / SNPS / GME OPEN, carried 12/04 NVDA CONF-FAILED; W precision 1/6, recall 4/5.
+- **I-36:** the 12/07 review re-checked against official closes — one grade change (precision 7/7 → 6/7, GME +1.98%); correction appended there.
+- **Owner (R-3, day 54):** bought a QQQ 0DTE 652C at 1.57 at 9:48, before the first eligible close; sold at 0.14 at 2:31 (−$143). Account $65.08, no open options. Grade D (review-assigned).
+- **Scorecard:** daily row; cumulative n=70; DAY-TYPE 12/08 row; UNCLEAR totals 18 days, +$2,598.
+- **Ledger:** **I-39 PROPOSED** (premarket breadth indicative, n=3); I-29 evidence (two own-record / carry-over misreads); I-36 nineteenth application.
+- **Option marks:** 8 recorded, 0 missing. Session 45, post-sample.
+- **DB sync DEFERRED; MUST_MENTION NOT regenerated.** There are no credentials. No credential recovery was attempted.
+- **Web search** (generic query, no owner details): GME's Q3 release (only the date announcement found).
+
+### DEVIATIONS
+
+- **DB sync and MUST_MENTION regeneration skipped for the thirty-fourth night.** Credentials are still not provisioned.
+- **Grading judgements, named:**
+  - **9:46 MIXED** (a lean up on a day flat from 9:45 whose named stuck branch played), not MISS.
+  - **The 12/07 GME vol test held OPEN** although its letter ("tomorrow's close-to-close", −1.13%) would read sellers; the report's timing is unverified and the card assumed a pre-open report.
+  - **The 12/08 TSLA window end** set to Wednesday's close, as for 12/07's card (the brief wrote "today/multi-day").
+  - **The owner's trade graded D** by this review; the owner overrides.
+- **The first-bar check was graded by me, of my own output.** This is a standing self-grading conflict, named.
+- **`playbook/PLAYBOOK.md` §6 journal not updated** — outside this routine's push scope.
+- **No unratified rule applied.** I-27, I-29, I-36, I-37, I-38 and I-39 are cited as proposals only.
+- **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended. The owner's trade was read from filled orders after the fact.
