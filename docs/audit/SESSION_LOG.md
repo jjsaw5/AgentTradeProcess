@@ -3751,3 +3751,30 @@ Session launched from this repository (§0 satisfied).
 - **`playbook/PLAYBOOK.md` §6 journal not updated** — outside this routine's push scope.
 - **No unratified rule applied.** I-27, I-29, I-36, I-37, I-38 and I-39 are cited as proposals only.
 - **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended. The owner's trade was read from filled orders after the fact.
+
+## 2026-12-09 — brief graded (n=71), FOMC day, on time; first-bar check #70 MISS (10:16 quiet); six carried radar items and three vol tests resolved; owner did not trade (account $65.02); DB sync DEFERRED (thirty-fifth night); option marks session 46 (post-sample)
+
+- **The brief ran on time** — committed 9:21:25 ET; header and data timestamps agree.
+- **First-bar checks:** 9:46 UNCLEAR leaning up (SPY's opening bar closed 26¢ over Tuesday's high). 10:16 correctly quiet (no 10:00 release in §3).
+- **The day:** both broke above Tuesday's highs at 10:00 and failed by 10:30; after 2:00 SPY broke Tuesday's low, both closed below at 3:30, then a +1.2% reversal into a flat close (SPY +0.04%, QQQ +0.63%, SMH +3.04%, GLD +2.35%, TSLA −4.30%). The FOMC outcome is UNVERIFIED here.
+- **Review** (`brief-review/reviews/2026-12-09.md`): F 7/11, O HIT, M MISS (marginal), G HIT; first-bar 9:46 MISS; radar today 1 CONF-PAID / 2 fired (SPY/QQQ post-2:30 down CONF-FAILED, TSLA CONF-PAID), NVDA and AVGO OPEN; carried TSLA ×2 CONF-PAID, NVDA ×2 CONF-FAILED; vol tests GME RICH ×2, SNPS ≈fair; W precision 9/11, recall 11/11.
+- **Facts flagged:** the brief's FOMC target range ("4.25–4.50%") and chair ("Powell") are wrong per search (October held 3.75–4.00%; the chair is Kevin Warsh since June).
+- **I-36:** the 12/08 review re-checked against official closes; no grade changes; correction appended there.
+- **Owner (R-3, day 55):** no option orders. Account $65.02.
+- **Scorecard:** daily row; cumulative n=71; all lines updated.
+- **Ledger:** I-39 fourth instance; I-24 regression evidence; I-29 credit (§0 record current); I-36 twentieth application. No new proposal.
+- **Option marks:** 8 recorded, 0 missing. Session 46, post-sample.
+- **DB sync DEFERRED; MUST_MENTION NOT regenerated.** There are no credentials. No credential recovery was attempted.
+- **Web searches** (generic queries, no owner details): the December 2026 FOMC decision (not found; October's hold and the chair found); an NVDA 10-Q filing (not found).
+
+### DEVIATIONS
+
+- **DB sync and MUST_MENTION regeneration skipped for the thirty-fifth night.** Credentials are still not provisioned.
+- **Grading judgements, named:**
+  - **Mood MISS on +0.04%** — a marginal miss by the rubric's letter; the brief's lean was right for most of the session (SPY −1.12% at 3:30).
+  - **SNPS ≈FAIR** on the card's close-to-close letter (+8.94% vs ±9.4%); from the straddle's Monday base the move was +14.4%.
+  - **The 12/07 GME test resolved RICH** although its window (Tuesday) closed before the report; the first post-report session (Wednesday, −0.24%) gives the same answer.
+  - **NVDA #2 held OPEN** — its confirmation needs the filing to be public, and the filing could not be verified.
+- **The first-bar check was graded by me, of my own output.** This is a standing self-grading conflict, named.
+- **No unratified rule applied.** I-24, I-27, I-29, I-36, I-37, I-38 and I-39 are cited as proposals only.
+- **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended.
