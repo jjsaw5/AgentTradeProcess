@@ -3778,3 +3778,26 @@ Session launched from this repository (§0 satisfied).
 - **The first-bar check was graded by me, of my own output.** This is a standing self-grading conflict, named.
 - **No unratified rule applied.** I-24, I-27, I-29, I-36, I-37, I-38 and I-39 are cited as proposals only.
 - **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended.
+
+## 2026-12-10 — NO BRIEF (CPI day; tenth full miss); first-bar check #71 MISS (10:16 not run); no-brief review (n stays 71); AVGO vol test RICH; owner did not trade (account $64.82); DB sync DEFERRED (thirty-sixth night); option marks session 47 (post-sample)
+
+- **No brief** at 9:47, 10:16 or 17:00 ET, on a CPI morning, after three on-time runs.
+- **First-bar checks:** 9:46 (no-brief fallback) UNCLEAR, split — QQQ leaning up after an AVGO-led opening pop. 10:16 not run.
+- **The day:** a −3% trend day from 10:15; both broke Wednesday's lows by 11:00 and closed at the lows. SPY −2.94%, QQQ −3.25%, SMH −5.06%, NVDA −5.50%, GLD −4.12%; AVGO +1.86% after +9.3% at 9:50. Driver: NO CLEAR DRIVER FOUND (the CPI number is UNVERIFIED here).
+- **No-brief review** (`brief-review/reviews/2026-12-10.md`): the 9:46 check graded **MISS**.
+- **Carried radar:** AVGO vol test RICH; the 12/09 NVDA 10-Q card not graded (filing unverifiable). OPEN 0.
+- **I-36:** the 12/09 review re-checked against official closes — one grade change (precision 9/11 → 8/11, MRKR +1.86%); correction appended there.
+- **Owner (R-3, day 56):** no option orders. Account $64.82.
+- **Scorecard:** NO-BRIEF row; first-bar and radar lines updated; precision corrected; n unchanged.
+- **Ledger:** I-27 twelfth instance; I-36 twenty-first application. No new proposal.
+- **Option marks:** 8 recorded, 0 missing. Session 47, post-sample.
+- **DB sync DEFERRED; MUST_MENTION NOT regenerated.** There are no credentials. No credential recovery was attempted.
+
+### DEVIATIONS
+
+- **DB sync and MUST_MENTION regeneration skipped for the thirty-sixth night.** Credentials are still not provisioned.
+- **The brief did not run.** The first-bar fallback ran on Wednesday's levels.
+- **Grading judgement, named:** the 12/09 NVDA 10-Q card closed as **NOT GRADED** (its precondition — a public filing — could not be verified), rather than held OPEN indefinitely or graded on price alone.
+- **The first-bar check was graded by me, of my own output.** This is a standing self-grading conflict, named.
+- **No unratified rule applied.** I-27 and I-36 are cited as proposals only.
+- **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended.
