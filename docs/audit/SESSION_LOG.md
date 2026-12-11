@@ -3801,3 +3801,30 @@ Session launched from this repository (§0 satisfied).
 - **The first-bar check was graded by me, of my own output.** This is a standing self-grading conflict, named.
 - **No unratified rule applied.** I-27 and I-36 are cited as proposals only.
 - **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended.
+
+## 2026-12-11 — brief on time (9:17); first-bar check #72 MIXED (10:16 quiet); review n=72; NVDA "10-Q filed" found false → I-40 PROPOSED; 12/09 NVDA card reclassified NO-TRIGGER; owner did not trade (account $64.77); DB sync DEFERRED (thirty-seventh night); option marks session 48 (post-sample)
+
+- **Brief:** on time (committed 9:17 ET, a re-run of an 08:13 copy). UNCLEAR; mood mildly bearish.
+- **First-bar checks:** 9:46 UNCLEAR, no lean (both on Thursday's lows). 10:16 quiet (no 10:00 release in §3).
+- **The day:** SPY closed one bar under Thursday's low at 10:00 while QQQ held by 1.5¢; the pair broke over the premarket highs at 11:00 and held. SPY +0.27%, QQQ +1.23%, SMH +3.29%, DELL −8.97%, GME −17.52%, USO −5.46%.
+- **Review** (`brief-review/reviews/2026-12-11.md`): F 13/14, O HIT, M MISS, G HIT, first-bar MIXED; radar 1 CONF-PAID / 3 fired (SPY/QQQ bull paid; USO and GME invalidated), NVDA bear OPEN to the Monday 12/14 close (pre-registered tonight); precision 5/6, recall 11/12.
+- **The one factual miss:** "NVDA 10-Q FILED Wednesday (EDGAR)". The EDGAR-mirrored filing index shows no NVDA 10-Q since 2026-08-26; the 12/09 filing is an 8-K (Item 5.02, compensation). The same brief's GME 424B5 claim checked out to the accession number.
+- **Fed hike verified:** 25bp on 12/09 to 4.00–4.25% (NPR, Axios) — this also confirms the 12/09 review's ✗ on "4.25–4.50%".
+- **I-36:** the 12/10 review re-checked on official closes — no grade changes; AVGO RICH stands (+1.99%). Correction appended there, with the 12/09 NVDA reclassification.
+- **Owner (R-3, day 57):** no option orders. Account $64.77; no open options.
+- **Scorecard:** 12/11 row; cumulative lines updated to n=72.
+- **Ledger:** I-40 PROPOSED (filing claims carry form type, date and accession number); I-39 fifth instance; I-24 compliance credit.
+- **Option marks:** 8 recorded, 0 missing. Session 48, post-sample.
+- **DB sync DEFERRED; MUST_MENTION NOT regenerated.** There are no credentials. No credential recovery was attempted.
+
+### DEVIATIONS
+
+- **DB sync and MUST_MENTION regeneration skipped for the thirty-seventh night.** Credentials are still not provisioned.
+- **A prior grade changed:** the 12/09 #2 NVDA card moved from "not graded" (12/10 review) to **NO-TRIGGER**, on new evidence (the filing index). Recorded additively in both reviews; NO-TRIGGER 63 → 64.
+- **Grading judgements, named:**
+  - The GME card was graded on its first branch to fire (bounce, invalidated). Under its "bear wins" whipsaw rule the later bear fire would grade CONF-PAID; not adopted, per the 11/02 precedent, and recorded for the owner.
+  - The NVDA card's window end (the Monday 12/14 close) was set tonight; the brief named only "today/multi-day".
+  - "11:00" was counted as an early break for the regime grade.
+- **The first-bar check was graded by me, of my own output.** This is a standing self-grading conflict, named.
+- **No unratified rule applied.** I-24, I-27, I-36, I-39 and I-40 are cited as proposals only.
+- **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended.
