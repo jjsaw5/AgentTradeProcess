@@ -3828,3 +3828,29 @@ Session launched from this repository (§0 satisfied).
 - **The first-bar check was graded by me, of my own output.** This is a standing self-grading conflict, named.
 - **No unratified rule applied.** I-24, I-27, I-36, I-39 and I-40 are cited as proposals only.
 - **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended.
+
+## 2026-12-14 — brief fired 12:03 PM (mid-session; I-27 thirteenth instance); first-bar check #73 MISS (no brief at 9:46; 10:16 not run); review n=73 under the 10/14 late-brief convention; 12/11 NVDA bear CONF-PAID; owner did not trade (account $64.65); DB sync DEFERRED (thirty-eighth night); option marks session 49 (post-sample)
+
+- **Brief:** absent at 9:46 and 10:16; the run fired 12:03 PM and committed 12:14 ET (`c6d248d`), self-labelled "mid-session edition", clock correct.
+- **First-bar checks:** 9:46 (no-brief fallback on Friday's range) UNCLEAR, split — QQQ over Friday's high, SPY not. 10:16 not run (no brief §3).
+- **The day:** both broke Friday's highs in the first bar and failed; QQQ back under at 11:30; SPY under Friday's low from 12:30 on and off; a last-bar flush. SPY −1.11%, QQQ −1.38% (8¢ over Friday's low), SMH −2.90%. ORCL reported EPS 2.04 vs 1.82 after the close.
+- **Review** (`brief-review/reviews/2026-12-14.md`), 10/14 convention stated before grading: F 10/13, O NOT GRADED, M HIT, G HIT, first-bar MISS; radar 0 fired after publish (SPY/QQQ NO-TRIGGER; WDC, XLE, ORCL OPEN with window ends pre-registered tonight); carried 12/11 NVDA bear CONF-PAID (strict, −0.67%); precision 13/20, recall 9/10 (contaminated by the midday publish, stated).
+- **Factual misses:** GME "no clear driver" despite the 12/10 424B5; TLT's green-day count; TSLA's 345.75 dated to the wrong day.
+- **I-36:** the 12/11 review re-checked on official closes — no grade changes; one wording fix (MRNA 39¢). Correction appended there.
+- **Owner (R-3, day 58):** no option orders. Account $64.65; no open options.
+- **Scorecard:** 12/14 row; cumulative lines to n=73.
+- **Ledger:** I-27 thirteenth instance plus a part (b) gap (watchlist grading on a post-11:00 brief); I-40 second instance (a missed filing). No new item.
+- **Option marks:** 8 recorded, 0 missing. Session 49, post-sample.
+- **DB sync DEFERRED; MUST_MENTION NOT regenerated.** There are no credentials. No credential recovery was attempted.
+
+### DEVIATIONS
+
+- **DB sync and MUST_MENTION regeneration skipped for the thirty-eighth night.** Credentials are still not provisioned.
+- **The brief ran 2h45m late.** It was graded under the 10/14 convention (an unratified practice, I-27 (b)), stated before grading.
+- **Grading judgements, named:**
+  - The watchlist was graded close-to-close as on 10/14 although the midday publish contaminates it; the caveat is in the review and the ledger.
+  - The SPY/QQQ card was read as an AND (NO-TRIGGER by 8¢); a SPY-only reading would have paid. Recorded, not adopted.
+  - Window ends for WDC (Thu 12/17 close) and XLE (Tue 12/15 close) were set tonight; the brief named "multi-day" and "today–tomorrow".
+- **The first-bar check was graded by me, of my own output.** This is a standing self-grading conflict, named.
+- **No unratified rule applied as a rule.** I-24, I-27, I-36, I-39 and I-40 are cited as proposals only.
+- **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended.
