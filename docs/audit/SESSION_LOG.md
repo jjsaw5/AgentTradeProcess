@@ -3854,3 +3854,29 @@ Session launched from this repository (§0 satisfied).
 - **The first-bar check was graded by me, of my own output.** This is a standing self-grading conflict, named.
 - **No unratified rule applied as a rule.** I-24, I-27, I-36, I-39 and I-40 are cited as proposals only.
 - **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended.
+
+## 2026-12-15 — brief fired 12:44 PM (mid-session; I-27 fourteenth instance); first-bar check #74 MIXED (no brief at 9:46; 10:16 not run); review n=74 under the 10/14 convention; 12/14 XLE bear CONF-PAID; owner did not trade (account $64.54); DB sync DEFERRED (thirty-ninth night); option marks session 50 (post-sample)
+
+- **Brief:** absent at 9:46 and 10:16 (PPI morning); fired 12:44 PM, committed 12:54 ET (`70bd9ad`), self-labelled LATE RUN, clock correct.
+- **First-bar checks:** 9:46 (no-brief fallback on Monday's range) UNCLEAR, no lean. 10:16 not run (no brief §3).
+- **The day:** both under Monday's lows at 10:15; QQQ back inside by 10:30, SPY never; a SPY box 691.5–694 from 1:45; a last-bar flush. SPY −1.28%, QQQ −0.86%, all 11 sectors red; ORCL +9.89%.
+- **Review** (`brief-review/reviews/2026-12-15.md`): F 9/14, O NOT GRADED, M HIT, G HIT, first-bar MIXED; radar 0/1 (SPY down CONF-FAILED on its own chop clause, alternative recorded), MU vol test OPEN; carried XLE bear CONF-PAID (strict, −2.93%); precision 12/23, recall 8/9 (contaminated, stated).
+- **Factual misses:** "SPY −1.4% Monday"; GME's 12/11 figure and driver; USO 12/11; Friday's levels labelled Thursday's; §0's five-of-18 UNCLEAR record.
+- **I-36:** the 12/14 review re-checked on official closes — no grade changes; WDC base → 315.35, ORCL base → 98.60. Correction appended there.
+- **Owner (R-3, day 59):** no option orders. Account $64.54; no open options.
+- **Scorecard:** 12/15 row; cumulative lines to n=74.
+- **Ledger:** I-27 fourteenth instance; I-29 evidence (§0 quoted a flattering subset of the record); I-40 third instance. No new item.
+- **Option marks:** 8 recorded, 0 missing. Session 50, post-sample.
+- **DB sync DEFERRED; MUST_MENTION NOT regenerated.** There are no credentials. No credential recovery was attempted.
+
+### DEVIATIONS
+
+- **DB sync and MUST_MENTION regeneration skipped for the thirty-ninth night.** Credentials are still not provisioned.
+- **The brief ran 3h24m late.** Graded under the 10/14 convention (an unratified practice, I-27 (b)), stated before grading.
+- **Grading judgements, named:**
+  - SPY card #1 graded CONF-FAILED on its "chop 693–697 into 3:00" clause, which was met after the 1:45 fire; read as a no-entry clause only, the card would be CONF-PAID (690 printed 3:55). Recorded, not adopted.
+  - The brief's restated WDC and XLE cards were treated as status notes on the 12/14 cards, not new cards (no double count).
+  - The watchlist was graded close-to-close despite the midday publish; the caveat is stated.
+- **The first-bar check was graded by me, of my own output.** This is a standing self-grading conflict, named.
+- **No unratified rule applied as a rule.** I-27, I-29, I-36 and I-40 are cited as proposals only.
+- **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended.
