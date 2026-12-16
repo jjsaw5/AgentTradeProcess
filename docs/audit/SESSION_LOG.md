@@ -3880,3 +3880,30 @@ Session launched from this repository (§0 satisfied).
 - **The first-bar check was graded by me, of my own output.** This is a standing self-grading conflict, named.
 - **No unratified rule applied as a rule.** I-27, I-29, I-36 and I-40 are cited as proposals only.
 - **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended.
+
+## 2026-12-16 — brief late (fired 9:24, published 9:36; I-27 fifteenth instance); first-bar checks #75–76 HIT / HIT; review n=75; owner did not trade (account $64.53); DB sync DEFERRED (fortieth night); option marks session 51 (post-sample)
+
+- **Brief:** committed 9:36 ET (`49a06a9`), after the open but before the 9:46 check; graded as a pre-market brief (12/04 precedent).
+- **First-bar checks:** 9:46 and 10:16 (NAHB at 10:00 in §3) both UNCLEAR, no lean; nothing fired on either.
+- **The day:** a morning fade to an 11:10 low (QQQ under 630 at 11:15), then a semis-led run from 1:45 (QQQ over Tuesday's high at 2:00). SPY +1.09%, QQQ +1.97%, SMH +5.42%; JBL +20.9%, MU +7.7%. LEN missed after the close.
+- **Review** (`brief-review/reviews/2026-12-16.md`): F 13/16, O HIT, M HIT, G HIT, first-bar HIT ×2; radar 2 CONF-PAID / 3 fired (QQQ bear invalidated; DELL halo and USO bull paid), MU vol test OPEN; precision 10/12, recall 11/11.
+- **Factual misses:** "surprise Fed hike on Dec 10"; NVDA's session count; §0 "no current record available".
+- **I-36:** the 12/15 review re-checked on official closes — no grade changes. Correction appended there.
+- **Owner (R-3, day 60):** no option orders. Account $64.53; no open options.
+- **Scorecard:** 12/16 row; cumulative lines to n=75.
+- **Ledger:** I-27 fifteenth instance; I-29 evidence (third own-record miss in three sessions); I-39 sixth instance. No new item.
+- **Option marks:** 8 recorded, 0 missing. Session 51, post-sample.
+- **DB sync DEFERRED; MUST_MENTION NOT regenerated.** There are no credentials. No credential recovery was attempted.
+
+### DEVIATIONS
+
+- **DB sync and MUST_MENTION regeneration skipped for the fortieth night.** Credentials are still not provisioned.
+- **The brief ran six minutes after the open.** Graded as pre-market under the 12/04 precedent (not the 10/14 late convention), because it carried 9:25 premarket data and every trigger was gated to 10:00 or later.
+- **Grading judgements, named:**
+  - QQQ card graded on the first branch to fire (bear, invalidated); the later bull would have paid. Recorded, not adopted.
+  - DELL's trigger placed at 10:30, the first close meeting both the 310 retest and the "JBL > +15%" condition.
+  - USO's window ("10:45 AM onward") closed at today's close.
+  - Today's MU straddle card was counted as a separate vol test from 12/15's (different bands, same window).
+- **The first-bar checks were graded by me, of my own output.** This is a standing self-grading conflict, named.
+- **No unratified rule applied as a rule.** I-27, I-29, I-36 and I-39 are cited as proposals only.
+- **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended.
