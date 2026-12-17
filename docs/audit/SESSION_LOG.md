@@ -3907,3 +3907,29 @@ Session launched from this repository (§0 satisfied).
 - **The first-bar checks were graded by me, of my own output.** This is a standing self-grading conflict, named.
 - **No unratified rule applied as a rule.** I-27, I-29, I-36 and I-39 are cited as proposals only.
 - **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended.
+
+## 2026-12-17 — brief late (fired 9:30, published 9:41; I-27 sixteenth instance); first-bar checks #77–78 HIT / HIT; review n=76; WDC go (12/14) CONF-PAID; owner did not trade (account $64.56); DB sync DEFERRED (forty-first night); option marks session 52 (post-sample)
+
+- **Brief:** committed 9:41 ET (`a47c8d6`), after the open but before the 9:46 check; graded as pre-market (12/04, 12/16 precedent).
+- **First-bar checks:** 9:46 and 10:16 (pending home sales at 10:00) both UNCLEAR, leaning up on price only.
+- **The day:** a full gap over Wednesday's range that trended to the bell. SPY +3.30%, QQQ +4.47%, all 11 sectors green, SMH +8.28%. MU beat and fell 6.3% after hours; NKE in line.
+- **Review** (`brief-review/reviews/2026-12-17.md`): F 14/15 (§0's own record exact), O HIT, M HIT, G MIXED, first-bar HIT ×2; radar 2 CONF-PAID / 2 fired (NVDA hold, MRNA absorb), SPY/QQQ NO-TRIGGER (retest-only on a gap-and-go day), MU OPEN; carried WDC go CONF-PAID; precision 9/9, recall 17/19.
+- **I-36:** the 12/16 review re-checked on official closes — no grade changes. Correction appended there.
+- **Owner (R-3, day 61):** no option orders. Account $64.56; no open options.
+- **Scorecard:** 12/17 row; cumulative lines to n=76.
+- **Ledger:** I-27 sixteenth instance; I-29 credit; I-39 seventh instance; I-24 regression. No new item.
+- **Option marks:** 8 recorded, 0 missing. Session 52, post-sample.
+- **DB sync DEFERRED; MUST_MENTION NOT regenerated.** There are no credentials. No credential recovery was attempted.
+
+### DEVIATIONS
+
+- **DB sync and MUST_MENTION regeneration skipped for the forty-first night.** Credentials are still not provisioned.
+- **The brief ran eleven minutes after the open.** Graded as pre-market under the 12/04 / 12/16 precedent.
+- **Grading judgements, named:**
+  - NVDA's "hold $130 on every close" card was given its 10:00 close as the trigger and graded at the 4:00 close (no numeric target).
+  - MRNA's "morning" window closed at the 12:00 close (the 11/09 noon precedent).
+  - Regime graded MIXED (the 11/17 shape) for "narrow … fragile" on an 11-of-11 day.
+  - The index card's retest-only clause was applied as written (NO-TRIGGER), recorded as a cost instance.
+- **The first-bar checks were graded by me, of my own output.** This is a standing self-grading conflict, named.
+- **No unratified rule applied as a rule.** I-24, I-27, I-29, I-36 and I-39 are cited as proposals only.
+- **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended.
