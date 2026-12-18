@@ -3933,3 +3933,34 @@ Session launched from this repository (§0 satisfied).
 - **The first-bar checks were graded by me, of my own output.** This is a standing self-grading conflict, named.
 - **No unratified rule applied as a rule.** I-24, I-27, I-29, I-36 and I-39 are cited as proposals only.
 - **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended.
+
+## 2026-12-18 — brief late (fired 9:32, published 9:45:45; I-27 seventeenth instance); first-bar checks #79–80 HIT / MIXED; review n=77; quad witching trended instead of pinning; owner did not trade (account $64.75); DB sync DEFERRED (forty-second night); option marks session 53 (post-sample)
+
+- **Brief:** committed 9:45:45 ET, fifteen seconds before the 9:46 check. Graded as pre-market under the 12/04 / 12/16 / 12/17 precedent: it carried opening data and gated every trigger to 10:00 or later.
+- **First-bar checks:** 9:46 split, leaning up; 10:16 (10:00 releases) UNCLEAR, lean withdrawn.
+- **The day:** a 1.9% trend day through Thursday's highs on quad witching. SPY +1.47% on the dividend-adjusted prior close (ex-dividend $2.34), QQQ +1.56%, all 11 sectors green.
+- **Review** (`brief-review/reviews/2026-12-18.md`):
+  - F 13/14 (✗ the MU card misread its own open-to-close test as close-to-close); O HIT; M MISS; G MISS (10/16 shape).
+  - First-bar checks: 9:46 HIT, 10:16 MIXED.
+  - Radar: SPY/QQQ bull CONF-PAID (R-2); NVDA reclaim CONF-PAID (+2.44%); MU continuation CONF-FAILED.
+  - Vol tests resolved: ORCL UNDERPRICED; MU RICH ×2; MU ≈FAIR. OPEN 0.
+  - Precision 4/6, recall 11/11.
+- **I-36:** the 12/17 review re-checked on official closes — no grade changes. Correction appended there.
+- **Owner (R-3, day 62):** no option orders. Account $64.75; no open options.
+- **Scorecard:** 12/18 row; cumulative lines to n=77.
+- **Ledger:** I-27 seventeenth instance; I-29 (MU card misread); I-39 eighth instance. No new item.
+- **Option marks:** 8 recorded (SPY 718 / QQQ 668, 0DTE and 12/21), 0 missing. Session 53, post-sample.
+- **DB sync DEFERRED; MUST_MENTION NOT regenerated.** There are no credentials. No credential recovery was attempted.
+
+### DEVIATIONS
+
+- **DB sync and MUST_MENTION regeneration skipped for the forty-second night.** Credentials are still not provisioned.
+- **The brief published fifteen seconds before the first check.** Graded as pre-market under the 12/04 precedent.
+- **Grading judgements, named:**
+  - The SPY/QQQ card was graded R-2 with QQQ 670 as the printed target. SPY's ≈721 target sat under the trigger.
+  - MU was graded on the first branch to fire (continuation, failed); the 1:15 reclaim would have paid. Recorded, not adopted.
+  - Percentages used the dividend-adjusted prior close (SPY 716.80).
+  - Regime graded MISS for "chop / quad-witching pin" on a trend day, per the 10/16 precedent.
+- **The first-bar checks were graded by me, of my own output.** This is a standing self-grading conflict, named.
+- **No unratified rule applied as a rule.** I-27, I-29, I-36 and I-39 are cited as proposals only.
+- **Read-only brokerage held:** no order was placed, modified or cancelled, and no entry, exit or size was recommended.
